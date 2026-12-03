@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T12:00:04+00:00",
+  "updated_at": "2026-12-03T15:22:02+00:00",
   "usd_brl": 5.55,
   "modelos": [
     {
@@ -85,8 +85,8 @@
       "custo_resumo_brl": 0.0158
     },
     {
-      "id": "grok-3-mini",
-      "nome": "Grok 3 mini (xAI)",
+      "id": "grok-4-20",
+      "nome": "Grok 4.20 (xAI)",
       "preset_id": "grok",
       "input_usd": 0.3,
       "output_usd": 0.5,
@@ -245,8 +245,8 @@
       "custo_resumo_brl": 0.111
     },
     {
-      "id": "glm-5-1",
-      "nome": "GLM-5.1 (Z.ai)",
+      "id": "glm-5-4",
+      "nome": "GLM-5.4 (Z.ai)",
       "preset_id": "zai",
       "input_usd": 1.4,
       "output_usd": 4.4,
